@@ -20,12 +20,9 @@ toc:
 
 The SQuADDS (Superconducting Qubit And Device Design and Simulation) Database Project {% cite Shanto2024squaddsvalidated %} is an open-source resource aimed at advancing research in superconducting quantum device designs. It provides a robust workflow for generating and simulating superconducting quantum device designs, facilitating the accurate prediction of Hamiltonian parameters across a wide range of design geometries.
 
-Present focus of my work is twofolds:
+Two of our newer works build on SQuADDS: [QCap](/projects/1b_project/) {% cite shanto2026qcap %}, a physics-corrected graph neural network for the capacitance matrix of any planar layout, and component-level inverse design of transmon qubits with neural networks {% cite seidel2026componentlevelinversedesigntransmon %}.
 
-- More modular and accurate simulation primitives and models to speed up complex simulations
-- Developing foundation ML models and AI agent harnesses to aid with quantum-device design workflows. 
-
-More on these to come soon :)
+I'm now working on SQuADDS 2.0 to make the dataset exponentially more useful for design work 😉 Stay tuned!
 
 ## Resources
 
