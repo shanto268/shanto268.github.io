@@ -16,15 +16,6 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-```python
-print("Hello world!")
-```
-```bash
-$ Hello world!
-```
-
-Welcome to my website 👋🏽
-
 I am Shanto, a PhD candidate in Physics (focusing on quantum hardware) at the University of Southern California ✌️
 
 Since 2022, I have been having the time of my life deep in the quantum trenches at the [Levenson-Falk Lab](https://dornsife.usc.edu/lfl/) as a Graduate Research Assistant.
