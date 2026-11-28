@@ -65,10 +65,6 @@ def _(np):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    # Quantum wells and resonant tunneling
-
-    <span class="byline"><a href="/">Sadman Ahmed Shanto</a> · PHYS 540 Solid State, USC, Fall 2022</span>
-
     A *quantum well* is a potential well thin enough that only discrete energies are allowed inside it. Quantum wells sit in lasers, photodetectors, modulators and switches. Here we solve a well numerically, put two wells next to each other, and send electrons through a pair of barriers. The plots are live, so move the sliders.
     """)
     return

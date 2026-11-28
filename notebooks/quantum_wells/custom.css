@@ -1,47 +1,63 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap");
 
-:root {
-  --qw-ink: #1b1a19;
+:root,
+html:root {
+  --marimo-text-font: "Roboto", sans-serif;
+  --marimo-heading-font: "Roboto", sans-serif;
+  --background: #ffffff;
+  --foreground: #000000;
+  --primary: #990000;
+  --primary-foreground: #ffffff;
+  --link: #990000;
+  --accent: #f8eaea;
+  --qw-ink: #000000;
   --qw-ink-3: #6b6662;
-  --qw-rule: #e4e1dc;
   --qw-accent: #990000;
   --qw-wash: rgba(153, 0, 0, 0.1);
 }
 
-.dark,
-.dark-theme,
-[data-theme="dark"] {
-  --qw-ink: #ece8e2;
-  --qw-ink-3: #9a938b;
-  --qw-rule: #2f2c29;
-  --qw-accent: #ffcc00;
-  --qw-wash: rgba(255, 204, 0, 0.14);
+body.dark,
+body.dark-theme {
+  --background: #1c1c1d;
+  --foreground: #e8e8e8;
+  --primary: #ffc72c;
+  --primary-foreground: #1c1c1d;
+  --link: #ffc72c;
+  --accent: rgba(255, 199, 44, 0.14);
+  --qw-ink: #e8e8e8;
+  --qw-ink-3: #9a9a9a;
+  --qw-accent: #ffc72c;
+  --qw-wash: rgba(255, 199, 44, 0.14);
+}
+
+[data-testid="notebook-actions-dropdown"],
+[data-testid="watermark"],
+div.fixed.right-8 {
+  display: none !important;
 }
 
 .markdown,
 .markdown p,
 .markdown li,
 .markdown summary {
-  font-family: "STIX Two Text", "Times New Roman", serif;
-  font-size: 1.0625rem;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
   line-height: 1.6;
+  color: var(--qw-ink);
 }
 
-.markdown h1,
 .markdown h2 {
-  font-family: "STIX Two Text", "Times New Roman", serif;
-  font-weight: 600;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
   text-wrap: balance;
+  color: var(--qw-ink);
 }
 
-.markdown h1 {
-  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
-}
-
-.markdown .byline,
 .markdown figcaption,
 .markdown .note {
-  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
   font-size: 0.875rem;
   color: var(--qw-ink-3);
 }
@@ -58,26 +74,19 @@
   background: #ffffff;
 }
 
-.markdown a {
+.markdown a,
+.markdown details summary {
   color: var(--qw-accent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
-}
-
-.markdown .byline {
-  display: block;
-  margin-bottom: 0.75rem;
 }
 
 .markdown details summary {
   cursor: pointer;
-  color: var(--qw-accent);
 }
 
 .qw-plot {
   width: 100%;
   height: auto;
-  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-family: "Roboto", sans-serif;
   font-size: 12px;
 }
 
