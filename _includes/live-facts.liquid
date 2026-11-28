@@ -1,0 +1,19 @@
+<section class="live-facts" id="live-facts" aria-label="Live facts" hidden>
+  <p class="live-facts-label">Right now</p>
+  <div class="live-facts-stage"></div>
+  <p class="live-facts-sr" aria-live="polite"></p>
+  <div class="live-facts-bar">
+    <button type="button" class="live-facts-how" aria-expanded="false" aria-controls="live-facts-notes">how?</button>
+    <span class="live-facts-count" aria-hidden="true"></span>
+    <span class="live-facts-nav">
+      <button type="button" class="live-facts-btn" data-step="-1" aria-label="Previous fact">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button type="button" class="live-facts-btn" data-step="1" aria-label="Next fact">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </span>
+  </div>
+  <div class="live-facts-notes" id="live-facts-notes" hidden></div>
+</section>
+<script defer src="{{ '/assets/js/live-facts.js' | relative_url | bust_file_cache }}"></script>

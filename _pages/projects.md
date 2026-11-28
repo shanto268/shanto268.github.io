@@ -12,6 +12,8 @@ horizontal: false
 
 Projects that I have worked on over the years... Includes work done as part of my PhD to command-line tools for renaming WhatsApp images—and *everything* in between.
 
+{% include live-facts.liquid %}
+
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}

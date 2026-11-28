@@ -1377,3 +1377,195 @@ ninja-keys::part(ninja-input-wrapper) {
   color: var(--global-text-color) !important;
   border-bottom: 1px solid var(--global-text-color) !important;
 }
+
+// Live facts (projects page)
+
+.live-facts {
+  margin: 1.5rem 0 0.5rem;
+  padding: 0.85rem 0 0.6rem;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &[hidden] {
+    display: none;
+  }
+
+  .live-facts-label {
+    margin: 0 0 0.35rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    color: var(--global-text-color-light);
+  }
+
+  .live-facts-stage,
+  .live-facts-notes {
+    display: grid;
+  }
+
+  .live-facts-notes[hidden] {
+    display: none;
+  }
+
+  .live-facts-text,
+  .live-facts-note {
+    grid-area: 1 / 1;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+
+    &.is-active {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  .live-facts-text {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    color: var(--global-text-color);
+    text-wrap: pretty;
+  }
+
+  .live-facts-num {
+    color: var(--global-theme-color);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .live-facts-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.6rem;
+  }
+
+  .live-facts-how {
+    margin-right: auto;
+    padding: 0.1rem 0.15rem;
+    border: 0;
+    background: none;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+    cursor: pointer;
+
+    &:hover,
+    &[aria-expanded="true"] {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .live-facts-count {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .live-facts-nav {
+    display: inline-flex;
+    gap: 0.4rem;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .live-facts-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background: none;
+    color: var(--global-text-color);
+    cursor: pointer;
+    transition:
+      border-color 0.15s ease,
+      color 0.15s ease;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+  }
+
+  .live-facts-how:focus-visible,
+  .live-facts-btn:focus-visible,
+  .live-facts-note a:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+    border-radius: 999px;
+  }
+
+  .live-facts-note a:focus-visible {
+    border-radius: 3px;
+  }
+
+  .live-facts-notes {
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .live-facts-note {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+
+    p {
+      margin: 0 0 0.45rem;
+    }
+
+    a {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .live-facts-eq {
+    font-family: SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    color: var(--global-text-color);
+    overflow-wrap: anywhere;
+  }
+
+  .live-facts-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-facts .live-facts-text,
+  .live-facts .live-facts-note,
+  .live-facts .live-facts-btn {
+    transition: none;
+  }
+}
+
+.live-facts .live-facts-text.has-alt {
+  display: grid;
+
+  .live-facts-alt {
+    grid-area: 1 / 1;
+    visibility: hidden;
+
+    &.is-on {
+      visibility: visible;
+    }
+  }
+}
+
+.live-facts .live-facts-text:not(.is-active) .live-facts-alt.is-on {
+  visibility: hidden;
+}
