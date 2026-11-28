@@ -223,6 +223,7 @@ include: ["_pages", "_*.js", ".nojekyll"]
 exclude:
   - requirements.txt
   - notebooks/
+  - supabase/
   - tests/
   # Preserve blog sources locally without publishing posts or the blog index.
   - _posts/
@@ -286,6 +287,11 @@ sass:
 # -----------------------------------------------------------------------------
 # Jekyll Minifier
 # -----------------------------------------------------------------------------
+
+# Public Supabase settings for the shared qubit and wavepackets (anon key is public by design, access is locked down by RLS)
+supabase:
+  url: https://mkjiayhpvoecygwsemmp.supabase.co
+  anon_key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1ramlheWhwdm9lY3lnd3NlbW1wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5MDUwMDIsImV4cCI6MjExMTQ4MTAwMn0.yUfy6JO_MlLxGF5OyI_iazKozqD5eXX8WrIyWM9xVLw
 
 jekyll-minifier:
   exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*", "projects/6_project/**/*"]

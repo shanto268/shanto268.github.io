@@ -50,6 +50,10 @@
     <!-- Footer -->
     {% include footer.liquid %}
 
+    {% unless page.collection == 'projects' %}
+      {% include wavepackets.liquid %}
+    {% endunless %}
+
     <!-- JavaScripts -->
     {% include scripts/jquery.liquid %}
     {% include scripts/bootstrap.liquid %}
