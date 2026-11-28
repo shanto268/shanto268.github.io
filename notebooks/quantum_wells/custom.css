@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap");
+
+:root {
+  --qw-ink: #1b1a19;
+  --qw-ink-3: #6b6662;
+  --qw-rule: #e4e1dc;
+  --qw-accent: #990000;
+  --qw-wash: rgba(153, 0, 0, 0.1);
+}
+
+.dark,
+.dark-theme,
+[data-theme="dark"] {
+  --qw-ink: #ece8e2;
+  --qw-ink-3: #9a938b;
+  --qw-rule: #2f2c29;
+  --qw-accent: #ffcc00;
+  --qw-wash: rgba(255, 204, 0, 0.14);
+}
+
+.markdown,
+.markdown p,
+.markdown li,
+.markdown summary {
+  font-family: "STIX Two Text", "Times New Roman", serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.markdown h1,
+.markdown h2 {
+  font-family: "STIX Two Text", "Times New Roman", serif;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.markdown h1 {
+  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+}
+
+.markdown .byline,
+.markdown figcaption,
+.markdown .note {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.875rem;
+  color: var(--qw-ink-3);
+}
+
+.markdown figure {
+  margin: 1.25rem 0;
+  text-align: center;
+}
+
+.markdown figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 3px;
+  background: #ffffff;
+}
+
+.markdown a {
+  color: var(--qw-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.markdown .byline {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.markdown details summary {
+  cursor: pointer;
+  color: var(--qw-accent);
+}
+
+.qw-plot {
+  width: 100%;
+  height: auto;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 12px;
+}
+
+.qw-plot text {
+  fill: var(--qw-ink-3);
+}
+
+.qw-plot .ax {
+  stroke: var(--qw-ink-3);
+  stroke-width: 1;
+}
+
+.qw-plot .guide {
+  stroke: var(--qw-ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+  opacity: 0.55;
+}
+
+.qw-plot polyline {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.qw-plot .ink {
+  stroke: var(--qw-ink);
+  stroke-width: 1.5;
+}
+
+.qw-plot .heavy {
+  stroke-width: 2.5;
+}
+
+.qw-plot .accent {
+  stroke: var(--qw-accent);
+  stroke-width: 2;
+}
+
+.qw-plot .fill {
+  fill: var(--qw-wash);
+  stroke: none;
+}
