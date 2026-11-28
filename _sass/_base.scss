@@ -237,6 +237,29 @@ html[data-theme="dark"] .card {
   }
 }
 
+.profile figure {
+  position: relative;
+  container-type: inline-size;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.profile-face {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--global-bg-color);
+  font-size: 62cqw;
+  line-height: 1;
+}
+
+.profile figure.is-face .profile-face {
+  display: flex;
+}
+
 .profile.float-right {
   margin-left: 1rem;
 }
