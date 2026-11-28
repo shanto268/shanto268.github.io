@@ -2,7 +2,8 @@
 layout: page
 title: Personal Projects
 description: not as serious as it sounds
-img: assets/img/logo.png
+img: assets/img/projects/tea.svg
+img_dark: assets/img/projects/tea-dark.svg
 importance: 7
 category: fun
 giscus_comments: true

@@ -2,7 +2,8 @@
 layout: page
 title: "Bang!: The Dice Game"
 description: Object Oriented Programming Course @ TTU
-img: assets/img/research/academic/oop_thumbnail.png
+img: assets/img/projects/dice.svg
+img_dark: assets/img/projects/dice-dark.svg
 importance: 7
 category: classes
 giscus_comments: true

@@ -5,7 +5,8 @@ description: Levenson-Falk Lab
 seo_title: Superconducting Qubit Quasiparticle Dynamics and Mitigation
 seo_description: Sadman Ahmed Shanto's experimental work on quasiparticle dynamics, Andreev bound states, nanobridge-SQUID devices, fabrication, cryogenic measurement, and probabilistic state inference.
 keywords: superconducting qubits, quasiparticle dynamics, Andreev bound states, nanobridge SQUID, Josephson junction, quantum hardware, nanofabrication, cryogenic measurement, Hidden Markov model
-img: assets/img/research/lfl/nanobridge_sem.png
+img: assets/img/projects/quasiparticles.svg
+img_dark: assets/img/projects/quasiparticles-dark.svg
 importance: 1
 category: grad-research
 related_publications: true

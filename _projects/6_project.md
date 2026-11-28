@@ -2,7 +2,8 @@
 layout: page
 title: Quantum Wells and Resonant Tunneling
 description: Solid State Course @ USC
-img: assets/img/research/academic/ss_thumbnail.png
+img: assets/img/projects/qwell.svg
+img_dark: assets/img/projects/qwell-dark.svg
 importance: 5
 category: classes
 giscus_comments: true

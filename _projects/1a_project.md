@@ -6,6 +6,8 @@ seo_title: SQuADDS — Superconducting Quantum Device Design Automation
 seo_description: SQuADDS is Sadman Ahmed Shanto's open-source validated database and simulation workflow for superconducting qubit design, electromagnetic simulation, inverse design, and programmatic layout generation.
 keywords: SQuADDS, superconducting qubit design, quantum hardware, design automation, electromagnetic simulation, inverse design, transmon, quantum EDA, GDS, AI for science
 img: assets/img/research/lfl/squadds.png
+img_dark: assets/img/research/lfl/squadds-dark.png
+img_pad: true
 importance: 1
 category: grad-research
 related_publications: true

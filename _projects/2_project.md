@@ -5,7 +5,8 @@ description: Advanced Particle Detector Lab
 seo_title: Muon Tomography, Particle Detectors, DAQ, and ML Reconstruction
 seo_description: Sadman Ahmed Shanto's work building portable muon telescopes, detector optics, SiPM and PMT instrumentation, FPGA and CAMAC data acquisition, Geant4 simulation, and ML reconstruction.
 keywords: muon tomography, muography, particle detector, SiPM, PMT, data acquisition, FPGA, CAMAC, Geant4, scientific machine learning, instrumentation
-img: assets/img/research/apd/thumbnail.png
+img: assets/img/projects/muon.svg
+img_dark: assets/img/projects/muon-dark.svg
 importance: 2
 category: undergrad-research
 related_publications: true

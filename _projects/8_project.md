@@ -2,7 +2,8 @@
 layout: page
 title: Physics Lab
 description: Intermediate Physics Lab Course @ TTU
-img: assets/img/research/academic/physics_lab_thumbnail.png
+img: assets/img/projects/doubleslit.svg
+img_dark: assets/img/projects/doubleslit-dark.svg
 importance: 6
 category: classes
 giscus_comments: true

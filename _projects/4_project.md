@@ -5,7 +5,8 @@ description: Center for Multidisciplinary Research in Traffic
 seo_title: Autonomous-Vehicle Behavior Modeling and Traffic Simulation
 seo_description: Open-source cellular-automaton research on mixed autonomous and human traffic, reinforcement-learning control, platoon formation, and emergent traffic behavior.
 keywords: autonomous vehicles, traffic simulation, cellular automata, reinforcement learning, platoon formation, Nagel-Schreckenberg, scientific computing
-img: assets/img/research/academic/techmrt_thumbnail.png
+img: assets/img/projects/selfdriving.svg
+img_dark: assets/img/projects/selfdriving-dark.svg
 importance: 4
 category: undergrad-research
 citation: True

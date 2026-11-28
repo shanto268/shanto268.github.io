@@ -6,6 +6,7 @@ seo_title: QCap — capacitance matrix of any planar superconducting layout
 seo_description: QCap is Sadman Ahmed Shanto's physics-corrected graph neural network that predicts the full Maxwell capacitance matrix of any planar superconducting circuit layout from its GDS file, released open source in SQuADDS.
 keywords: QCap, SQuADDS, capacitance matrix, graph neural network, physics-informed machine learning, superconducting qubits, GDS, Ansys Q3D, method of moments, AI for science
 img: assets/img/research/lfl/qcap.png
+img_dark: assets/img/research/lfl/qcap-dark.png
 importance: 1
 category: grad-research
 toc:

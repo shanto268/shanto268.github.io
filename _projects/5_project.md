@@ -5,7 +5,8 @@ description: Quantum Device Course @ USC
 seo_title: Experimentally Verified Fluxonium Design and Simulation
 seo_description: A superconducting-circuit project connecting fluxonium design, circuit simulation, and experimental verification.
 keywords: fluxonium, superconducting circuits, quantum device design, circuit simulation, experimental physics
-img: assets/img/research/academic/device_thumbnail.png
+img: assets/img/projects/fluxonium.svg
+img_dark: assets/img/projects/fluxonium-dark.svg
 importance: 5
 category: classes
 giscus_comments: true

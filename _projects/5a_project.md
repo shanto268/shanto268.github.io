@@ -5,7 +5,8 @@ description: Open Quantum Systems Course @ USC
 seo_title: Charge-Noise Modeling in a Planar Trimon Circuit
 seo_description: Open-quantum-systems analysis of charge noise and decoherence in a planar trimon superconducting circuit.
 keywords: trimon, charge noise, superconducting circuits, open quantum systems, decoherence, quantum hardware
-img: assets/img/research/academic/oqs_thumbnail.png
+img: assets/img/projects/trimon.svg
+img_dark: assets/img/projects/trimon-dark.svg
 importance: 5
 category: classes
 citation: True

@@ -2,7 +2,8 @@
 layout: distill
 title: Transmittance of Light through Air-Water Boundaries at Different Optical Depths
 description: Freshman Year Math Project
-img: assets/img/research/academic/math-ttu_thumbnail.png
+img: assets/img/projects/refraction.svg
+img_dark: assets/img/projects/refraction-dark.svg
 importance: 6
 category: classes
 giscus_comments: true
