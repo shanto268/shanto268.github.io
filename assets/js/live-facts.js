@@ -427,7 +427,7 @@
       facts.forEach((f) => f.ready && refresh(f));
     }, reduceMotion.matches ? 1000 : 250);
   }
-  reduceMotion.addEventListener?.("change", startTicking);
+  if (reduceMotion.addEventListener) reduceMotion.addEventListener("change", startTicking);
 
   root.hidden = false;
   render(false);
