@@ -216,3 +216,25 @@
     transition: none;
   }
 }
+
+.flip-badge .badge-me {
+  display: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.profile-flip[data-flipped="true"] .flip-badge {
+  width: 2.75rem;
+  height: 2.75rem;
+  overflow: hidden;
+}
+
+.profile-flip[data-flipped="true"] .flip-badge svg {
+  display: none;
+}
+
+.profile-flip[data-flipped="true"] .flip-badge .badge-me {
+  display: block;
+}
