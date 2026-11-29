@@ -61,16 +61,7 @@
 
   var me = { x: 0, y: 0, amp: 0, on: false };
   var peers = new Map();
-  var wander = { amp: 0, f: [0.031, 0.023, 0.047, 0.019], ph: [0, 0, 0, 0].map(function () { return Math.random() * 6.28; }) };
   var t0 = performance.now(), raf = 0, last = 0, running = false;
-
-  function wanderPos(t) {
-    var w = wander;
-    return [
-      0.5 + 0.32 * Math.sin(w.f[0] * t + w.ph[0]) + 0.1 * Math.sin(w.f[2] * t * 2.3 + w.ph[2]),
-      0.5 + 0.32 * Math.sin(w.f[1] * t + w.ph[1]) + 0.1 * Math.sin(w.f[3] * t * 2.1 + w.ph[3]),
-    ];
-  }
 
   function size() {
     var dpr = Math.min(window.devicePixelRatio || 1, 1);
@@ -108,9 +99,6 @@
       p.amp += ((p.on ? 0.9 : 0) - p.amp) * 0.15;
       push(p.x * vw, p.y * vh, p.amp);
     });
-    wander.amp += ((peers.size ? 0 : 0.75) - wander.amp) * 0.03;
-    var wp = wanderPos(t * 6);
-    push(wp[0] * vw, wp[1] * vh, wander.amp);
 
     gl.viewport(0, 0, cv.width, cv.height);
     gl.clearColor(0, 0, 0, 0);

@@ -26,16 +26,41 @@ layout: default
           {% endif %}
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
       30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Sadman Ahmed Shanto"
-            cache_bust=true
-          %}
+          {% if page.profile.qubit %}
+            <div class="profile-flip" data-flipped="false">
+              <div class="flip-face flip-front">
+                {%
+                  include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Sadman Ahmed Shanto"
+                  cache_bust=true
+                %}
+              </div>
+              <div class="flip-face flip-back" aria-hidden="true" inert>
+                {% include shared-qubit.liquid %}
+              </div>
+              <button type="button" class="flip-badge" aria-pressed="false" aria-label="Flip to the shared qubit" title="Flip">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <ellipse cx="12" cy="12" rx="8.5" ry="3" />
+                  <path d="M12 12 L16.6 6.6" />
+                  <circle cx="16.6" cy="6.6" r="1.6" class="dot" />
+                </svg>
+              </button>
+            </div>
+          {% else %}
+            {%
+              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Portrait of Sadman Ahmed Shanto"
+              cache_bust=true
+            %}
+          {% endif %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
       </div>
       <script defer src="{{ '/assets/js/profile.js' | relative_url }}"></script>
+      {% if page.profile.qubit %}
+        <script defer src="{{ '/assets/js/profile-flip.js' | relative_url }}"></script>
+      {% endif %}
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>

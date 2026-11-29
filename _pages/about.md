@@ -9,6 +9,7 @@ profile:
   align: right
   image: profile_pic.jpg
   image_circular: true # crops the image to make it circular
+  qubit: true
   # more_info: >
 
 news: false # includes a list of news items
@@ -25,5 +26,3 @@ From August 2025 to August 2026, I was a Research Intern at [Google Quantum AI](
 From May to August 2025, I was a Summer Research Intern at [Quantum Elements Inc.](https://quantumelements.ai/), where I helped build the calibration capabilities of the Constellation product and owned the development of the agentic AI system for automating measurement and calibration workflows for the [Rigetti Novera Quantum Processor](https://www.rigetti.com/novera), built on the [Quantum Machines](https://quantum-machines.co/) ecosystem.
 
 In 2021, I received my BSc in Applied Physics with minors in Math and Computer Science from Texas Tech University 🔴⚫️
-
-{% include shared-qubit.liquid %}

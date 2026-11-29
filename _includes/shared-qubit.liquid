@@ -1,24 +1,21 @@
 <link rel="stylesheet" href="{{ '/assets/css/live-demos.css' | relative_url | bust_file_cache }}">
-<section class="shared-qubit" id="shared-qubit" aria-labelledby="sq-label">
-  <p class="sq-label" id="sq-label">One qubit, shared by every visitor</p>
-  <div class="sq-body">
-    <canvas class="sq-sphere" tabindex="0" role="img" aria-label="Bloch sphere showing the shared qubit's state. Drag or use the arrow keys to turn it."></canvas>
-    <div class="sq-side">
-      <div class="sq-gates" role="group" aria-label="Apply a gate">
-        <button type="button" class="sq-gate" data-gate="X">X</button>
-        <button type="button" class="sq-gate" data-gate="Y">Y</button>
-        <button type="button" class="sq-gate" data-gate="Z">Z</button>
-        <button type="button" class="sq-gate" data-gate="H">H</button>
-        <button type="button" class="sq-gate" data-gate="S">S</button>
-        <button type="button" class="sq-gate" data-gate="T">T</button>
-        <button type="button" class="sq-gate sq-measure" data-gate="M">Measure</button>
-      </div>
-      <p class="sq-count" aria-live="polite">&nbsp;</p>
-      <button type="button" class="sq-how" aria-expanded="false" aria-controls="sq-notes">how?</button>
-    </div>
+<section class="shared-qubit" id="shared-qubit" aria-label="Shared qubit">
+  <p class="sq-count" aria-live="polite">&nbsp;</p>
+  <canvas class="sq-sphere" tabindex="0" role="img" aria-label="Bloch sphere showing the shared qubit's state. Drag or use the arrow keys to turn it."></canvas>
+  <div class="sq-gates" role="group" aria-label="Apply a gate">
+    <button type="button" class="sq-gate" data-gate="X">X</button>
+    <button type="button" class="sq-gate" data-gate="Y">Y</button>
+    <button type="button" class="sq-gate" data-gate="Z">Z</button>
+    <button type="button" class="sq-gate" data-gate="H">H</button>
+    <button type="button" class="sq-gate" data-gate="S">S</button>
+    <button type="button" class="sq-gate" data-gate="T">T</button>
+  </div>
+  <div class="sq-foot">
+    <button type="button" class="sq-gate sq-measure" data-gate="M">Measure</button>
+    <button type="button" class="sq-how" aria-expanded="false" aria-controls="sq-notes">how?</button>
   </div>
   <div class="sq-notes" id="sq-notes" hidden>
-    <p>This is one simulated qubit, and every visitor to this site acts on the same copy. Each gate rotates its state on the Bloch sphere, e.g. X takes |0⟩ to |1⟩ and H takes |0⟩ to the equator. Measure collapses it to |0⟩ or |1⟩ with the right odds, for everyone. Drag the sphere to turn it.</p>
+    <p>Every visitor to this site acts on the same simulated qubit. Each gate rotates its state on the Bloch sphere, e.g. X takes |0⟩ to |1⟩ and H takes |0⟩ to the equator. Measure collapses it to |0⟩ or |1⟩ with the right odds, for everyone. Drag the sphere to turn it.</p>
     <p class="sq-offline" hidden>The shared copy can't be reached right now, so for now this one is only yours.</p>
   </div>
 </section>
